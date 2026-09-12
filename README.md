@@ -1,3 +1,5 @@
+
+
 # Project MUSK (Multi-UAV Simulation Kit)
 
 A lightweight multi-UAV simulation kit built on PX4 + Gazebo + ROS Noetic, packaged in Docker. Provides a clean environment for testing algorithms without embedded implementations.
@@ -111,4 +113,4 @@ Built-in tools for:
 
 ## Requirements
 
-- Docker only
+- Docker, xauth, and xhost
